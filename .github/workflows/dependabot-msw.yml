@@ -1,7 +1,10 @@
 name: Update MSW Worker
 
+# pull_request, not pull_request_target: GitHub blocks pull_request_target on
+# public repositories by default. A Dependabot PR's workflow gets the write
+# token declared below, as GitHub's Dependabot automation examples rely on.
 on:
-  pull_request_target:
+  pull_request:
     paths:
       - 'package.json'
       - 'bun.lock'

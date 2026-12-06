@@ -35,6 +35,10 @@ test:coverage` prints a coverage table to stdout.
 | Single test file            | `bun run test ComponentName` |
 | Dev server (headless/agent) | `bun run start -- --no-open` |
 
+**A flaky test gets its cause fixed.** A sleep, a retry until green, or a
+skip only hides it. Where the cause cannot be found, delete the test and say
+why in the request, so the gap is on the record rather than in the suite.
+
 The build uses Bun's built-in TypeScript 7 type checker. Run
 `bun run check` to check types without building. It does not require the
 `typescript` package; `i18next-parser` still brings its own TypeScript dependency.

@@ -28,7 +28,7 @@ test:coverage` prints a coverage table to stdout.
 | What                        | Command                      |
 | --------------------------- | ---------------------------- |
 | TypeScript + Vite build     | `bun run build`              |
-| Oxlint                      | `bun run lint`               |
+| Bun lint                    | `bun run lint`               |
 | Bun format check            | `bun run fmt:check`          |
 | Vitest with coverage        | `bun run test:coverage`      |
 | Playwright E2E tests        | `bun run test:e2e`           |
@@ -47,7 +47,7 @@ The build uses Bun's built-in TypeScript 7 type checker. Run
 
 Run once, by a person. The start command fails until they are done.
 
-- [ ] Install [Bun](https://bun.sh/) 1.4.4 or later (or run `mise install`)
+- [ ] Install [Bun](https://bun.sh/) 1.5.0 or later (or run `mise install`)
 - [ ] Run `bun install`
 
 ## Capturing evidence

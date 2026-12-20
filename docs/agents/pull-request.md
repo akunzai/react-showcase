@@ -61,9 +61,9 @@ touches, not by who wrote it, such as `Risk: Low — fixes a typo in
 docs/agents/verification.md`. With one
 maintainer there is no second reviewer to give a higher tier a meaning.
 
-| Tier | The change touches |
-| --- | --- |
-| Low | Documentation or tests only |
+| Tier   | The change touches                                                                                                           |
+| ------ | ---------------------------------------------------------------------------------------------------------------------------- |
+| Low    | Documentation or tests only                                                                                                  |
 | Medium | Any other behaviour, any always-human path, or what a plain `git revert` would not undo, which also carries Merge confidence |
 
 **Always-human paths**: `.github/workflows/` (CI and deploy). A change touching one is
